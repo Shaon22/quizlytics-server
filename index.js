@@ -5,7 +5,7 @@ require ('dotenv').config();
 
 const genAI = new GoogleGenerativeAI(process.env.AI_API_KEY)
 const app = express();
-const port = process.env.PORT || 4000;
+const port = process.env.PORT || 5000;
 
 app.use(cors({
   origin: [
